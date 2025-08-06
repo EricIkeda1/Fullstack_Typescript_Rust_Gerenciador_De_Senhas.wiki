@@ -1,0 +1,1 @@
+Welcome to the Fullstack_Typescript_Rust_Gerenciador_De_Senhas wiki!
